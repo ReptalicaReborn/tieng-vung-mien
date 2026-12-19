@@ -1,0 +1,180 @@
+{"suite": "dialects50", "id": "V01", "pair": 1, "style": "local", "region": "Nghệ An", "answer": [4, 2, 8]}
+{"suite": "dialects50", "id": "V02", "pair": 1, "style": "standard", "region": "Nghệ An", "answer": [4, 2, 8]}
+{"suite": "dialects50", "id": "V03", "pair": 2, "style": "local", "region": "Nghệ An", "answer": [2, 4, -1]}
+{"suite": "dialects50", "id": "V04", "pair": 2, "style": "standard", "region": "Nghệ An", "answer": [2, 4, -1]}
+{"suite": "dialects50", "id": "V05", "pair": 3, "style": "local", "region": "Nghệ An", "answer": [0, 1, 0]}
+{"suite": "dialects50", "id": "V06", "pair": 3, "style": "standard", "region": "Nghệ An", "answer": [0, 1, 0]}
+{"suite": "dialects50", "id": "V07", "pair": 4, "style": "local", "region": "Huế", "answer": [2, 3, 1]}
+{"suite": "dialects50", "id": "V08", "pair": 4, "style": "standard", "region": "Huế", "answer": [2, 3, 1]}
+{"suite": "dialects50", "id": "V09", "pair": 5, "style": "local", "region": "Huế", "answer": [1, 2, 1]}
+{"suite": "dialects50", "id": "V10", "pair": 5, "style": "standard", "region": "Huế", "answer": [1, 2, 1]}
+{"suite": "dialects50", "id": "V11", "pair": 6, "style": "local", "region": "Huế", "answer": [15, 15, -1]}
+{"suite": "dialects50", "id": "V12", "pair": 6, "style": "standard", "region": "Huế", "answer": [15, 15, -1]}
+{"suite": "dialects50", "id": "V13", "pair": 7, "style": "local", "region": "Quảng Nam", "answer": [2, 7, 8]}
+{"suite": "dialects50", "id": "V14", "pair": 7, "style": "standard", "region": "Quảng Nam", "answer": [2, 7, 8]}
+{"suite": "dialects50", "id": "V15", "pair": 8, "style": "local", "region": "Quảng Nam", "answer": [1, 2, 0]}
+{"suite": "dialects50", "id": "V16", "pair": 8, "style": "standard", "region": "Quảng Nam", "answer": [1, 2, 0]}
+{"suite": "dialects50", "id": "V17", "pair": 9, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [14, 4, 2]}
+{"suite": "dialects50", "id": "V18", "pair": 9, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [14, 4, 2]}
+{"suite": "dialects50", "id": "V19", "pair": 10, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [3, 2, 0]}
+{"suite": "dialects50", "id": "V20", "pair": 10, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [3, 2, 0]}
+{"suite": "dialects50", "id": "V21", "pair": 11, "style": "local", "region": "Bắc Bộ", "answer": [200, 1800, 2300]}
+{"suite": "dialects50", "id": "V22", "pair": 11, "style": "standard", "region": "Bắc Bộ", "answer": [200, 1800, 2300]}
+{"suite": "dialects50", "id": "V23", "pair": 12, "style": "local", "region": "Bắc Bộ", "answer": [1, 2, -1]}
+{"suite": "dialects50", "id": "V24", "pair": 12, "style": "standard", "region": "Bắc Bộ", "answer": [1, 2, -1]}
+{"suite": "dialects50", "id": "V25", "pair": 13, "style": "local", "region": "Nghệ An", "answer": [2, 3, 0]}
+{"suite": "dialects50", "id": "V26", "pair": 13, "style": "standard", "region": "Nghệ An", "answer": [2, 3, 0]}
+{"suite": "dialects50", "id": "V27", "pair": 14, "style": "local", "region": "Huế", "answer": [3, 10, 12]}
+{"suite": "dialects50", "id": "V28", "pair": 14, "style": "standard", "region": "Huế", "answer": [3, 10, 12]}
+{"suite": "dialects50", "id": "V29", "pair": 15, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [100, 10, 90]}
+{"suite": "dialects50", "id": "V30", "pair": 15, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [100, 10, 90]}
+{"suite": "dialects50", "id": "V31", "pair": 16, "style": "local", "region": "Quảng Nam", "answer": [1, 1, 0]}
+{"suite": "dialects50", "id": "V32", "pair": 16, "style": "standard", "region": "Quảng Nam", "answer": [1, 1, 0]}
+{"suite": "dialects50", "id": "V33", "pair": 17, "style": "local", "region": "Bắc Bộ", "answer": [2, 2, 0]}
+{"suite": "dialects50", "id": "V34", "pair": 17, "style": "standard", "region": "Bắc Bộ", "answer": [2, 2, 0]}
+{"suite": "dialects50", "id": "V35", "pair": 18, "style": "local", "region": "Bắc Bộ", "answer": [2, 0, -1]}
+{"suite": "dialects50", "id": "V36", "pair": 18, "style": "standard", "region": "Bắc Bộ", "answer": [2, 0, -1]}
+{"suite": "dialects50", "id": "V37", "pair": 19, "style": "local", "region": "Bắc Bộ", "answer": [22, 28, 2]}
+{"suite": "dialects50", "id": "V38", "pair": 19, "style": "standard", "region": "Bắc Bộ", "answer": [22, 28, 2]}
+{"suite": "dialects50", "id": "V39", "pair": 20, "style": "local", "region": "Bắc Bộ", "answer": [8, 3, -1]}
+{"suite": "dialects50", "id": "V40", "pair": 20, "style": "standard", "region": "Bắc Bộ", "answer": [8, 3, -1]}
+{"suite": "dialects50", "id": "V41", "pair": 21, "style": "local", "region": "Bắc Bộ", "answer": [1, 2, 0]}
+{"suite": "dialects50", "id": "V42", "pair": 21, "style": "standard", "region": "Bắc Bộ", "answer": [1, 2, 0]}
+{"suite": "dialects50", "id": "V43", "pair": 22, "style": "local", "region": "Bắc Bộ", "answer": [0, 1, 2]}
+{"suite": "dialects50", "id": "V44", "pair": 22, "style": "standard", "region": "Bắc Bộ", "answer": [0, 1, 2]}
+{"suite": "dialects50", "id": "V45", "pair": 23, "style": "local", "region": "Bắc Bộ", "answer": [293, 298, 591]}
+{"suite": "dialects50", "id": "V46", "pair": 23, "style": "standard", "region": "Bắc Bộ", "answer": [293, 298, 591]}
+{"suite": "dialects50", "id": "V47", "pair": 24, "style": "local", "region": "Bắc Bộ", "answer": [2, 0, -1]}
+{"suite": "dialects50", "id": "V48", "pair": 24, "style": "standard", "region": "Bắc Bộ", "answer": [2, 0, -1]}
+{"suite": "dialects50", "id": "V49", "pair": 25, "style": "local", "region": "Nghệ An", "answer": [1, 2, 0]}
+{"suite": "dialects50", "id": "V50", "pair": 25, "style": "standard", "region": "Nghệ An", "answer": [1, 2, 0]}
+{"suite": "dialects50", "id": "V51", "pair": 26, "style": "local", "region": "Nghệ An", "answer": [2, 1, -1]}
+{"suite": "dialects50", "id": "V52", "pair": 26, "style": "standard", "region": "Nghệ An", "answer": [2, 1, -1]}
+{"suite": "dialects50", "id": "V53", "pair": 27, "style": "local", "region": "Nghệ An", "answer": [3, 4, 2]}
+{"suite": "dialects50", "id": "V54", "pair": 27, "style": "standard", "region": "Nghệ An", "answer": [3, 4, 2]}
+{"suite": "dialects50", "id": "V55", "pair": 28, "style": "local", "region": "Nghệ An", "answer": [0, 1, 1]}
+{"suite": "dialects50", "id": "V56", "pair": 28, "style": "standard", "region": "Nghệ An", "answer": [0, 1, 1]}
+{"suite": "dialects50", "id": "V57", "pair": 29, "style": "local", "region": "Nghệ An", "answer": [1, 0, 2]}
+{"suite": "dialects50", "id": "V58", "pair": 29, "style": "standard", "region": "Nghệ An", "answer": [1, 0, 2]}
+{"suite": "dialects50", "id": "V59", "pair": 30, "style": "local", "region": "Nghệ An", "answer": [5, 3, 10]}
+{"suite": "dialects50", "id": "V60", "pair": 30, "style": "standard", "region": "Nghệ An", "answer": [5, 3, 10]}
+{"suite": "dialects50", "id": "V61", "pair": 31, "style": "local", "region": "Huế", "answer": [1, 1, 0]}
+{"suite": "dialects50", "id": "V62", "pair": 31, "style": "standard", "region": "Huế", "answer": [1, 1, 0]}
+{"suite": "dialects50", "id": "V63", "pair": 32, "style": "local", "region": "Huế", "answer": [30, 15, 20]}
+{"suite": "dialects50", "id": "V64", "pair": 32, "style": "standard", "region": "Huế", "answer": [30, 15, 20]}
+{"suite": "dialects50", "id": "V65", "pair": 33, "style": "local", "region": "Huế", "answer": [5, 5, 1]}
+{"suite": "dialects50", "id": "V66", "pair": 33, "style": "standard", "region": "Huế", "answer": [5, 5, 1]}
+{"suite": "dialects50", "id": "V67", "pair": 34, "style": "local", "region": "Huế", "answer": [1, 0, 1]}
+{"suite": "dialects50", "id": "V68", "pair": 34, "style": "standard", "region": "Huế", "answer": [1, 0, 1]}
+{"suite": "dialects50", "id": "V69", "pair": 35, "style": "local", "region": "Huế", "answer": [2, 1, 1]}
+{"suite": "dialects50", "id": "V70", "pair": 35, "style": "standard", "region": "Huế", "answer": [2, 1, 1]}
+{"suite": "dialects50", "id": "V71", "pair": 36, "style": "local", "region": "Huế", "answer": [2, 1, 2]}
+{"suite": "dialects50", "id": "V72", "pair": 36, "style": "standard", "region": "Huế", "answer": [2, 1, 2]}
+{"suite": "dialects50", "id": "V73", "pair": 37, "style": "local", "region": "Quảng Nam", "answer": [4, 5, 0]}
+{"suite": "dialects50", "id": "V74", "pair": 37, "style": "standard", "region": "Quảng Nam", "answer": [4, 5, 0]}
+{"suite": "dialects50", "id": "V75", "pair": 38, "style": "local", "region": "Quảng Nam", "answer": [1, 1, 2]}
+{"suite": "dialects50", "id": "V76", "pair": 38, "style": "standard", "region": "Quảng Nam", "answer": [1, 1, 2]}
+{"suite": "dialects50", "id": "V77", "pair": 39, "style": "local", "region": "Quảng Nam", "answer": [2, 6, 10]}
+{"suite": "dialects50", "id": "V78", "pair": 39, "style": "standard", "region": "Quảng Nam", "answer": [2, 6, 10]}
+{"suite": "dialects50", "id": "V79", "pair": 40, "style": "local", "region": "Quảng Nam", "answer": [1000, 1000, 500]}
+{"suite": "dialects50", "id": "V80", "pair": 40, "style": "standard", "region": "Quảng Nam", "answer": [1000, 1000, 500]}
+{"suite": "dialects50", "id": "V81", "pair": 41, "style": "local", "region": "Quảng Nam", "answer": [2, 1, 1]}
+{"suite": "dialects50", "id": "V82", "pair": 41, "style": "standard", "region": "Quảng Nam", "answer": [2, 1, 1]}
+{"suite": "dialects50", "id": "V83", "pair": 42, "style": "local", "region": "Quảng Nam", "answer": [4, 1, 0]}
+{"suite": "dialects50", "id": "V84", "pair": 42, "style": "standard", "region": "Quảng Nam", "answer": [4, 1, 0]}
+{"suite": "dialects50", "id": "V85", "pair": 43, "style": "local", "region": "Quảng Nam", "answer": [2, 1, 2]}
+{"suite": "dialects50", "id": "V86", "pair": 43, "style": "standard", "region": "Quảng Nam", "answer": [2, 1, 2]}
+{"suite": "dialects50", "id": "V87", "pair": 44, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [1, 0, -1]}
+{"suite": "dialects50", "id": "V88", "pair": 44, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [1, 0, -1]}
+{"suite": "dialects50", "id": "V89", "pair": 45, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [500, 2000, 0]}
+{"suite": "dialects50", "id": "V90", "pair": 45, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [500, 2000, 0]}
+{"suite": "dialects50", "id": "V91", "pair": 46, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [3, 2, 2]}
+{"suite": "dialects50", "id": "V92", "pair": 46, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [3, 2, 2]}
+{"suite": "dialects50", "id": "V93", "pair": 47, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [7, 8, 0]}
+{"suite": "dialects50", "id": "V94", "pair": 47, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [7, 8, 0]}
+{"suite": "dialects50", "id": "V95", "pair": 48, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [0, 20, 120]}
+{"suite": "dialects50", "id": "V96", "pair": 48, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [0, 20, 120]}
+{"suite": "dialects50", "id": "V97", "pair": 49, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [1, 0, -1]}
+{"suite": "dialects50", "id": "V98", "pair": 49, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [1, 0, -1]}
+{"suite": "dialects50", "id": "V99", "pair": 50, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [1, 1, 2]}
+{"suite": "dialects50", "id": "V100", "pair": 50, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [1, 1, 2]}
+{"suite": "hard4", "id": "c30fa05e", "pair": 1, "style": "local", "region": "Nghệ An", "answer": [8, 2, 3, -1]}
+{"suite": "hard4", "id": "b9b16f0f", "pair": 1, "style": "standard", "region": "Nghệ An", "answer": [8, 2, 3, -1]}
+{"suite": "hard4", "id": "3e89bba1", "pair": 2, "style": "local", "region": "Nghệ An", "answer": [12, 13, 11, 5]}
+{"suite": "hard4", "id": "93a60f13", "pair": 2, "style": "standard", "region": "Nghệ An", "answer": [12, 13, 11, 5]}
+{"suite": "hard4", "id": "841af50c", "pair": 3, "style": "local", "region": "Nghệ An", "answer": [1, 0, 1, 2]}
+{"suite": "hard4", "id": "d427a3fe", "pair": 3, "style": "standard", "region": "Nghệ An", "answer": [1, 0, 1, 2]}
+{"suite": "hard4", "id": "24ed886f", "pair": 4, "style": "local", "region": "Nghệ An", "answer": [2, 2, 2, 2]}
+{"suite": "hard4", "id": "65059ad3", "pair": 4, "style": "standard", "region": "Nghệ An", "answer": [2, 2, 2, 2]}
+{"suite": "hard4", "id": "9c801734", "pair": 5, "style": "local", "region": "Huế", "answer": [1, 1, 2, 3]}
+{"suite": "hard4", "id": "bf3e1c4b", "pair": 5, "style": "standard", "region": "Huế", "answer": [1, 1, 2, 3]}
+{"suite": "hard4", "id": "a3511567", "pair": 6, "style": "local", "region": "Huế", "answer": [20, 17, 13, 54]}
+{"suite": "hard4", "id": "aa1af29b", "pair": 6, "style": "standard", "region": "Huế", "answer": [20, 17, 13, 54]}
+{"suite": "hard4", "id": "4074fee4", "pair": 7, "style": "local", "region": "Huế", "answer": [2, 5, 2, 2]}
+{"suite": "hard4", "id": "86d53a74", "pair": 7, "style": "standard", "region": "Huế", "answer": [2, 5, 2, 2]}
+{"suite": "hard4", "id": "7ed797b9", "pair": 8, "style": "local", "region": "Huế", "answer": [1, -1, 0, -1]}
+{"suite": "hard4", "id": "034ef826", "pair": 8, "style": "standard", "region": "Huế", "answer": [1, -1, 0, -1]}
+{"suite": "hard4", "id": "37c91eb3", "pair": 9, "style": "local", "region": "Quảng Nam", "answer": [1, 2, 1, 9]}
+{"suite": "hard4", "id": "e20e76ee", "pair": 9, "style": "standard", "region": "Quảng Nam", "answer": [1, 2, 1, 9]}
+{"suite": "hard4", "id": "fddf8d62", "pair": 10, "style": "local", "region": "Quảng Nam", "answer": [3, 3, 2, 2]}
+{"suite": "hard4", "id": "ffdd210f", "pair": 10, "style": "standard", "region": "Quảng Nam", "answer": [3, 3, 2, 2]}
+{"suite": "hard4", "id": "7b8025ea", "pair": 11, "style": "local", "region": "Quảng Nam", "answer": [600, 24, 480, 520]}
+{"suite": "hard4", "id": "aa98e3b1", "pair": 11, "style": "standard", "region": "Quảng Nam", "answer": [600, 24, 480, 520]}
+{"suite": "hard4", "id": "160ec049", "pair": 12, "style": "local", "region": "Quảng Nam", "answer": [-1, -1, 0, 1]}
+{"suite": "hard4", "id": "4a65b520", "pair": 12, "style": "standard", "region": "Quảng Nam", "answer": [-1, -1, 0, 1]}
+{"suite": "hard4", "id": "ddb07dbe", "pair": 13, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [110, 25, 0, 55]}
+{"suite": "hard4", "id": "62e43f05", "pair": 13, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [110, 25, 0, 55]}
+{"suite": "hard4", "id": "3f7afe0b", "pair": 14, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [3, 5, 7, 2]}
+{"suite": "hard4", "id": "f14ad7bb", "pair": 14, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [3, 5, 7, 2]}
+{"suite": "hard4", "id": "8c6ccf0c", "pair": 15, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [4, 3, 11, 0]}
+{"suite": "hard4", "id": "a96fddec", "pair": 15, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [4, 3, 11, 0]}
+{"suite": "hard4", "id": "59a3f048", "pair": 16, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [14, 16, 50, 1]}
+{"suite": "hard4", "id": "c36d1fdd", "pair": 16, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [14, 16, 50, 1]}
+{"suite": "hard4", "id": "fd726174", "pair": 17, "style": "local", "region": "Bắc Bộ", "answer": [5, 3, 3, 6]}
+{"suite": "hard4", "id": "b45ab49e", "pair": 17, "style": "standard", "region": "Bắc Bộ", "answer": [5, 3, 3, 6]}
+{"suite": "hard4", "id": "c485fd6a", "pair": 18, "style": "local", "region": "Bắc Bộ", "answer": [2, 3, 1, 2]}
+{"suite": "hard4", "id": "91258fa8", "pair": 18, "style": "standard", "region": "Bắc Bộ", "answer": [2, 3, 1, 2]}
+{"suite": "hard4", "id": "4a932896", "pair": 19, "style": "local", "region": "Bắc Bộ", "answer": [12, 8, 3, 4]}
+{"suite": "hard4", "id": "d7a95fdc", "pair": 19, "style": "standard", "region": "Bắc Bộ", "answer": [12, 8, 3, 4]}
+{"suite": "hard4", "id": "aeb01c27", "pair": 20, "style": "local", "region": "Bắc Bộ", "answer": [1, 0, -1, 2]}
+{"suite": "hard4", "id": "0c092a89", "pair": 20, "style": "standard", "region": "Bắc Bộ", "answer": [1, 0, -1, 2]}
+{"suite": "hard16", "id": "c30fa05e", "pair": 1, "style": "local", "region": "Nghệ An", "answer": [8, 2, 3, -1]}
+{"suite": "hard16", "id": "b9b16f0f", "pair": 1, "style": "standard", "region": "Nghệ An", "answer": [8, 2, 3, -1]}
+{"suite": "hard16", "id": "3e89bba1", "pair": 2, "style": "local", "region": "Nghệ An", "answer": [12, 13, 11, 5]}
+{"suite": "hard16", "id": "93a60f13", "pair": 2, "style": "standard", "region": "Nghệ An", "answer": [12, 13, 11, 5]}
+{"suite": "hard16", "id": "841af50c", "pair": 3, "style": "local", "region": "Nghệ An", "answer": [1, 0, 1, 2]}
+{"suite": "hard16", "id": "d427a3fe", "pair": 3, "style": "standard", "region": "Nghệ An", "answer": [1, 0, 1, 2]}
+{"suite": "hard16", "id": "24ed886f", "pair": 4, "style": "local", "region": "Nghệ An", "answer": [2, 2, 2, 2]}
+{"suite": "hard16", "id": "65059ad3", "pair": 4, "style": "standard", "region": "Nghệ An", "answer": [2, 2, 2, 2]}
+{"suite": "hard16", "id": "9c801734", "pair": 5, "style": "local", "region": "Huế", "answer": [1, 1, 2, 3]}
+{"suite": "hard16", "id": "bf3e1c4b", "pair": 5, "style": "standard", "region": "Huế", "answer": [1, 1, 2, 3]}
+{"suite": "hard16", "id": "a3511567", "pair": 6, "style": "local", "region": "Huế", "answer": [20, 17, 13, 54]}
+{"suite": "hard16", "id": "aa1af29b", "pair": 6, "style": "standard", "region": "Huế", "answer": [20, 17, 13, 54]}
+{"suite": "hard16", "id": "4074fee4", "pair": 7, "style": "local", "region": "Huế", "answer": [2, 5, 2, 2]}
+{"suite": "hard16", "id": "86d53a74", "pair": 7, "style": "standard", "region": "Huế", "answer": [2, 5, 2, 2]}
+{"suite": "hard16", "id": "7ed797b9", "pair": 8, "style": "local", "region": "Huế", "answer": [1, -1, 0, -1]}
+{"suite": "hard16", "id": "034ef826", "pair": 8, "style": "standard", "region": "Huế", "answer": [1, -1, 0, -1]}
+{"suite": "hard16", "id": "37c91eb3", "pair": 9, "style": "local", "region": "Quảng Nam", "answer": [1, 2, 1, 9]}
+{"suite": "hard16", "id": "e20e76ee", "pair": 9, "style": "standard", "region": "Quảng Nam", "answer": [1, 2, 1, 9]}
+{"suite": "hard16", "id": "fddf8d62", "pair": 10, "style": "local", "region": "Quảng Nam", "answer": [3, 3, 2, 2]}
+{"suite": "hard16", "id": "ffdd210f", "pair": 10, "style": "standard", "region": "Quảng Nam", "answer": [3, 3, 2, 2]}
+{"suite": "hard16", "id": "7b8025ea", "pair": 11, "style": "local", "region": "Quảng Nam", "answer": [600, 24, 480, 520]}
+{"suite": "hard16", "id": "aa98e3b1", "pair": 11, "style": "standard", "region": "Quảng Nam", "answer": [600, 24, 480, 520]}
+{"suite": "hard16", "id": "160ec049", "pair": 12, "style": "local", "region": "Quảng Nam", "answer": [-1, -1, 0, 1]}
+{"suite": "hard16", "id": "4a65b520", "pair": 12, "style": "standard", "region": "Quảng Nam", "answer": [-1, -1, 0, 1]}
+{"suite": "hard16", "id": "ddb07dbe", "pair": 13, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [110, 25, 0, 55]}
+{"suite": "hard16", "id": "62e43f05", "pair": 13, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [110, 25, 0, 55]}
+{"suite": "hard16", "id": "3f7afe0b", "pair": 14, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [3, 5, 7, 2]}
+{"suite": "hard16", "id": "f14ad7bb", "pair": 14, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [3, 5, 7, 2]}
+{"suite": "hard16", "id": "8c6ccf0c", "pair": 15, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [4, 3, 11, 0]}
+{"suite": "hard16", "id": "a96fddec", "pair": 15, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [4, 3, 11, 0]}
+{"suite": "hard16", "id": "59a3f048", "pair": 16, "style": "local", "region": "Nam Bộ · miền Tây", "answer": [14, 16, 50, 1]}
+{"suite": "hard16", "id": "c36d1fdd", "pair": 16, "style": "standard", "region": "Nam Bộ · miền Tây", "answer": [14, 16, 50, 1]}
+{"suite": "hard16", "id": "fd726174", "pair": 17, "style": "local", "region": "Bắc Bộ", "answer": [5, 3, 3, 6]}
+{"suite": "hard16", "id": "b45ab49e", "pair": 17, "style": "standard", "region": "Bắc Bộ", "answer": [5, 3, 3, 6]}
+{"suite": "hard16", "id": "c485fd6a", "pair": 18, "style": "local", "region": "Bắc Bộ", "answer": [2, 3, 1, 2]}
+{"suite": "hard16", "id": "91258fa8", "pair": 18, "style": "standard", "region": "Bắc Bộ", "answer": [2, 3, 1, 2]}
+{"suite": "hard16", "id": "4a932896", "pair": 19, "style": "local", "region": "Bắc Bộ", "answer": [12, 8, 3, 4]}
+{"suite": "hard16", "id": "d7a95fdc", "pair": 19, "style": "standard", "region": "Bắc Bộ", "answer": [12, 8, 3, 4]}
+{"suite": "hard16", "id": "aeb01c27", "pair": 20, "style": "local", "region": "Bắc Bộ", "answer": [1, 0, -1, 2]}
+{"suite": "hard16", "id": "0c092a89", "pair": 20, "style": "standard", "region": "Bắc Bộ", "answer": [1, 0, -1, 2]}

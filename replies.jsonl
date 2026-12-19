@@ -1,0 +1,1022 @@
+{"suite": "dialects50", "id": "V01", "model": "gpt-6-luna", "reply": "[4,2,8]", "cap": 0}
+{"suite": "dialects50", "id": "V02", "model": "gpt-6-luna", "reply": "[4,2,8]", "cap": 0}
+{"suite": "dialects50", "id": "V03", "model": "gpt-6-luna", "reply": "[2,4,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V04", "model": "gpt-6-luna", "reply": "[2,4,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V05", "model": "gpt-6-luna", "reply": "[0,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V06", "model": "gpt-6-luna", "reply": "[0,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V07", "model": "gpt-6-luna", "reply": "[2,3,1]", "cap": 0}
+{"suite": "dialects50", "id": "V08", "model": "gpt-6-luna", "reply": "[2,3,1]", "cap": 0}
+{"suite": "dialects50", "id": "V09", "model": "gpt-6-luna", "reply": "[1,2,1]", "cap": 0}
+{"suite": "dialects50", "id": "V10", "model": "gpt-6-luna", "reply": "[1,2,1]", "cap": 0}
+{"suite": "dialects50", "id": "V11", "model": "gpt-6-luna", "reply": "[15,15,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V12", "model": "gpt-6-luna", "reply": "[15,15,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V13", "model": "gpt-6-luna", "reply": "[2,7,8]", "cap": 0}
+{"suite": "dialects50", "id": "V14", "model": "gpt-6-luna", "reply": "[2,7,8]", "cap": 0}
+{"suite": "dialects50", "id": "V15", "model": "gpt-6-luna", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V16", "model": "gpt-6-luna", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V17", "model": "gpt-6-luna", "reply": "[14,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V18", "model": "gpt-6-luna", "reply": "[14,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V19", "model": "gpt-6-luna", "reply": "[3,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V20", "model": "gpt-6-luna", "reply": "[3,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V21", "model": "gpt-6-luna", "reply": "[200,1800,2300]", "cap": 0}
+{"suite": "dialects50", "id": "V22", "model": "gpt-6-luna", "reply": "[200,1800,2300]", "cap": 0}
+{"suite": "dialects50", "id": "V23", "model": "gpt-6-luna", "reply": "[1,2,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V24", "model": "gpt-6-luna", "reply": "[1,2,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V25", "model": "gpt-6-luna", "reply": "[2,3,0]", "cap": 0}
+{"suite": "dialects50", "id": "V26", "model": "gpt-6-luna", "reply": "[2,3,0]", "cap": 0}
+{"suite": "dialects50", "id": "V27", "model": "gpt-6-luna", "reply": "[3,10,12]", "cap": 0}
+{"suite": "dialects50", "id": "V28", "model": "gpt-6-luna", "reply": "[3,10,12]", "cap": 0}
+{"suite": "dialects50", "id": "V29", "model": "gpt-6-luna", "reply": "[100,10,90]", "cap": 0}
+{"suite": "dialects50", "id": "V30", "model": "gpt-6-luna", "reply": "[100,10,90]", "cap": 0}
+{"suite": "dialects50", "id": "V31", "model": "gpt-6-luna", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V32", "model": "gpt-6-luna", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V33", "model": "gpt-6-luna", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V34", "model": "gpt-6-luna", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V35", "model": "gpt-6-luna", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V36", "model": "gpt-6-luna", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V37", "model": "gpt-6-luna", "reply": "[22,28,2]", "cap": 0}
+{"suite": "dialects50", "id": "V38", "model": "gpt-6-luna", "reply": "[22,28,2]", "cap": 0}
+{"suite": "dialects50", "id": "V39", "model": "gpt-6-luna", "reply": "[8,3,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V40", "model": "gpt-6-luna", "reply": "[8,3,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V41", "model": "gpt-6-luna", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V42", "model": "gpt-6-luna", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V43", "model": "gpt-6-luna", "reply": "[0,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V44", "model": "gpt-6-luna", "reply": "[0,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V45", "model": "gpt-6-luna", "reply": "[293,298,591]", "cap": 0}
+{"suite": "dialects50", "id": "V46", "model": "gpt-6-luna", "reply": "[293,298,591]", "cap": 0}
+{"suite": "dialects50", "id": "V47", "model": "gpt-6-luna", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V48", "model": "gpt-6-luna", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V49", "model": "gpt-6-luna", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V50", "model": "gpt-6-luna", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V51", "model": "gpt-6-luna", "reply": "[2,1,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V52", "model": "gpt-6-luna", "reply": "[2,1,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V53", "model": "gpt-6-luna", "reply": "[3,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V54", "model": "gpt-6-luna", "reply": "[3,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V55", "model": "gpt-6-luna", "reply": "[0,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V56", "model": "gpt-6-luna", "reply": "[0,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V57", "model": "gpt-6-luna", "reply": "[1,0,2]", "cap": 0}
+{"suite": "dialects50", "id": "V58", "model": "gpt-6-luna", "reply": "[1,0,2]", "cap": 0}
+{"suite": "dialects50", "id": "V59", "model": "gpt-6-luna", "reply": "[5,3,10]", "cap": 0}
+{"suite": "dialects50", "id": "V60", "model": "gpt-6-luna", "reply": "[5,3,10]", "cap": 0}
+{"suite": "dialects50", "id": "V61", "model": "gpt-6-luna", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V62", "model": "gpt-6-luna", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V63", "model": "gpt-6-luna", "reply": "[30,15,20]", "cap": 0}
+{"suite": "dialects50", "id": "V64", "model": "gpt-6-luna", "reply": "[30,15,20]", "cap": 0}
+{"suite": "dialects50", "id": "V65", "model": "gpt-6-luna", "reply": "[5,5,1]", "cap": 0}
+{"suite": "dialects50", "id": "V66", "model": "gpt-6-luna", "reply": "[5,5,1]", "cap": 0}
+{"suite": "dialects50", "id": "V67", "model": "gpt-6-luna", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V68", "model": "gpt-6-luna", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V69", "model": "gpt-6-luna", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V70", "model": "gpt-6-luna", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V71", "model": "gpt-6-luna", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V72", "model": "gpt-6-luna", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V73", "model": "gpt-6-luna", "reply": "[4,5,0]", "cap": 0}
+{"suite": "dialects50", "id": "V74", "model": "gpt-6-luna", "reply": "[4,5,0]", "cap": 0}
+{"suite": "dialects50", "id": "V75", "model": "gpt-6-luna", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V76", "model": "gpt-6-luna", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V77", "model": "gpt-6-luna", "reply": "[2,6,10]", "cap": 0}
+{"suite": "dialects50", "id": "V78", "model": "gpt-6-luna", "reply": "[2,6,10]", "cap": 0}
+{"suite": "dialects50", "id": "V79", "model": "gpt-6-luna", "reply": "[1000,1000,500]", "cap": 0}
+{"suite": "dialects50", "id": "V80", "model": "gpt-6-luna", "reply": "[1000,1000,500]", "cap": 0}
+{"suite": "dialects50", "id": "V81", "model": "gpt-6-luna", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V82", "model": "gpt-6-luna", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V83", "model": "gpt-6-luna", "reply": "[4,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V84", "model": "gpt-6-luna", "reply": "[4,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V85", "model": "gpt-6-luna", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V86", "model": "gpt-6-luna", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V87", "model": "gpt-6-luna", "reply": "[1,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V88", "model": "gpt-6-luna", "reply": "[1,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V89", "model": "gpt-6-luna", "reply": "[500,2000,0]", "cap": 0}
+{"suite": "dialects50", "id": "V90", "model": "gpt-6-luna", "reply": "[500,2000,0]", "cap": 0}
+{"suite": "dialects50", "id": "V91", "model": "gpt-6-luna", "reply": "[3,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V92", "model": "gpt-6-luna", "reply": "[3,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V93", "model": "gpt-6-luna", "reply": "[7,8,0]", "cap": 0}
+{"suite": "dialects50", "id": "V94", "model": "gpt-6-luna", "reply": "[7,8,0]", "cap": 0}
+{"suite": "dialects50", "id": "V95", "model": "gpt-6-luna", "reply": "[0,20,120]", "cap": 0}
+{"suite": "dialects50", "id": "V96", "model": "gpt-6-luna", "reply": "[0,20,90]", "cap": 0}
+{"suite": "dialects50", "id": "V97", "model": "gpt-6-luna", "reply": "[1,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V98", "model": "gpt-6-luna", "reply": "[1,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V99", "model": "gpt-6-luna", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V100", "model": "gpt-6-luna", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V01", "model": "claude-haiku-5-5", "reply": "[4, 2, 8]", "cap": 0}
+{"suite": "dialects50", "id": "V02", "model": "claude-haiku-5-5", "reply": "```json\n[4, 2, 8]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V03", "model": "claude-haiku-5-5", "reply": "[2, 4, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V04", "model": "claude-haiku-5-5", "reply": "```json\n[2, 4, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V05", "model": "claude-haiku-5-5", "reply": "```json\n[0, 1, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V06", "model": "claude-haiku-5-5", "reply": "[0, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V07", "model": "claude-haiku-5-5", "reply": "[2, 3, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V08", "model": "claude-haiku-5-5", "reply": "```json\n[2, 3, 1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V09", "model": "claude-haiku-5-5", "reply": "[1, 2, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V10", "model": "claude-haiku-5-5", "reply": "[1, 2, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V11", "model": "claude-haiku-5-5", "reply": "[15, 15, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V12", "model": "claude-haiku-5-5", "reply": "[15, 15, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V13", "model": "claude-haiku-5-5", "reply": "[2, 7, 8]", "cap": 0}
+{"suite": "dialects50", "id": "V14", "model": "claude-haiku-5-5", "reply": "```json\n[2, 7, 8]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V15", "model": "claude-haiku-5-5", "reply": "```json\n[2, 2, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V16", "model": "claude-haiku-5-5", "reply": "[1, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V17", "model": "claude-haiku-5-5", "reply": "[14, 4, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V18", "model": "claude-haiku-5-5", "reply": "[14, 4, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V19", "model": "claude-haiku-5-5", "reply": "[3, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V20", "model": "claude-haiku-5-5", "reply": "[3, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V21", "model": "claude-haiku-5-5", "reply": "```json\n[100, 900, 1150]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V22", "model": "claude-haiku-5-5", "reply": "[200, 1800, 2300]", "cap": 0}
+{"suite": "dialects50", "id": "V23", "model": "claude-haiku-5-5", "reply": "```json\n[1, 2, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V24", "model": "claude-haiku-5-5", "reply": "[1, 2, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V25", "model": "claude-haiku-5-5", "reply": "[2, 3, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V26", "model": "claude-haiku-5-5", "reply": "[2, 3, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V27", "model": "claude-haiku-5-5", "reply": "```json\n[3, 10, 12]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V28", "model": "claude-haiku-5-5", "reply": "[3, 10, 12]", "cap": 0}
+{"suite": "dialects50", "id": "V29", "model": "claude-haiku-5-5", "reply": "[100, 30, 70]", "cap": 0}
+{"suite": "dialects50", "id": "V30", "model": "claude-haiku-5-5", "reply": "[100, 10, 90]", "cap": 0}
+{"suite": "dialects50", "id": "V31", "model": "claude-haiku-5-5", "reply": "[1, 1, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V32", "model": "claude-haiku-5-5", "reply": "[1, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V33", "model": "claude-haiku-5-5", "reply": "[2, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V34", "model": "claude-haiku-5-5", "reply": "[2, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V35", "model": "claude-haiku-5-5", "reply": "```json\n[2, 0, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V36", "model": "claude-haiku-5-5", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V37", "model": "claude-haiku-5-5", "reply": "[22, 28, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V38", "model": "claude-haiku-5-5", "reply": "[22, 28, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V39", "model": "claude-haiku-5-5", "reply": "[8, 3, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V40", "model": "claude-haiku-5-5", "reply": "```json\n[8, 3, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V41", "model": "claude-haiku-5-5", "reply": "[1, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V42", "model": "claude-haiku-5-5", "reply": "[1, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V43", "model": "claude-haiku-5-5", "reply": "[0, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V44", "model": "claude-haiku-5-5", "reply": "```json\n[0, 1, 2]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V45", "model": "claude-haiku-5-5", "reply": "[296.5, 301.5, 598]", "cap": 0}
+{"suite": "dialects50", "id": "V46", "model": "claude-haiku-5-5", "reply": "```json\n[293, 298, 591]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V47", "model": "claude-haiku-5-5", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V48", "model": "claude-haiku-5-5", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V49", "model": "claude-haiku-5-5", "reply": "[1, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V50", "model": "claude-haiku-5-5", "reply": "[1, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V51", "model": "claude-haiku-5-5", "reply": "```json\n[2, 1, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V52", "model": "claude-haiku-5-5", "reply": "[2, 1, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V53", "model": "claude-haiku-5-5", "reply": "[3, 4, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V54", "model": "claude-haiku-5-5", "reply": "[3, 4, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V55", "model": "claude-haiku-5-5", "reply": "[0, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V56", "model": "claude-haiku-5-5", "reply": "[0, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V57", "model": "claude-haiku-5-5", "reply": "[1, 0, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V58", "model": "claude-haiku-5-5", "reply": "[1, 0, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V59", "model": "claude-haiku-5-5", "reply": "[5, 3, 10]", "cap": 0}
+{"suite": "dialects50", "id": "V60", "model": "claude-haiku-5-5", "reply": "[5, 3, 10]", "cap": 0}
+{"suite": "dialects50", "id": "V61", "model": "claude-haiku-5-5", "reply": "```json\n[1, 1, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V62", "model": "claude-haiku-5-5", "reply": "```json\n[1, 1, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V63", "model": "claude-haiku-5-5", "reply": "[30, 15, 20]", "cap": 0}
+{"suite": "dialects50", "id": "V64", "model": "claude-haiku-5-5", "reply": "```json\n[30, 15, 20]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V65", "model": "claude-haiku-5-5", "reply": "[5, 5, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V66", "model": "claude-haiku-5-5", "reply": "[5, 5, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V67", "model": "claude-haiku-5-5", "reply": "```json\n[1, 0, 1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V68", "model": "claude-haiku-5-5", "reply": "[1, 0, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V69", "model": "claude-haiku-5-5", "reply": "[2, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V70", "model": "claude-haiku-5-5", "reply": "[2, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V71", "model": "claude-haiku-5-5", "reply": "```json\n[2, 1, 2]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V72", "model": "claude-haiku-5-5", "reply": "[2, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V73", "model": "claude-haiku-5-5", "reply": "```json\n[4, 5, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V74", "model": "claude-haiku-5-5", "reply": "```json\n[4, 4, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V75", "model": "claude-haiku-5-5", "reply": "```json\n[1, 1, 2]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V76", "model": "claude-haiku-5-5", "reply": "[1, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V77", "model": "claude-haiku-5-5", "reply": "```json\n[2, -1, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V78", "model": "claude-haiku-5-5", "reply": "[2, 6, 10]", "cap": 0}
+{"suite": "dialects50", "id": "V79", "model": "claude-haiku-5-5", "reply": "[1000, 1000, 500]", "cap": 0}
+{"suite": "dialects50", "id": "V80", "model": "claude-haiku-5-5", "reply": "```json\n[1000, 1000, 500]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V81", "model": "claude-haiku-5-5", "reply": "[2, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V82", "model": "claude-haiku-5-5", "reply": "```json\n[2, 1, 1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V83", "model": "claude-haiku-5-5", "reply": "[4, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V84", "model": "claude-haiku-5-5", "reply": "[4, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V85", "model": "claude-haiku-5-5", "reply": "[2, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V86", "model": "claude-haiku-5-5", "reply": "[2, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V87", "model": "claude-haiku-5-5", "reply": "[1, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V88", "model": "claude-haiku-5-5", "reply": "```json\n[1, 0, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V89", "model": "claude-haiku-5-5", "reply": "[500, 2000, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V90", "model": "claude-haiku-5-5", "reply": "[500, 2000, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V91", "model": "claude-haiku-5-5", "reply": "[3, 2, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V92", "model": "claude-haiku-5-5", "reply": "```json\n[3, 2, 2]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V93", "model": "claude-haiku-5-5", "reply": "[7, 8, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V94", "model": "claude-haiku-5-5", "reply": "```json\n[7, 8, 0]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V95", "model": "claude-haiku-5-5", "reply": "[0, 20, 120]", "cap": 0}
+{"suite": "dialects50", "id": "V96", "model": "claude-haiku-5-5", "reply": "[0, 20, 120]", "cap": 0}
+{"suite": "dialects50", "id": "V97", "model": "claude-haiku-5-5", "reply": "[1, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V98", "model": "claude-haiku-5-5", "reply": "```json\n[1, 0, -1]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V99", "model": "claude-haiku-5-5", "reply": "[1, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V100", "model": "claude-haiku-5-5", "reply": "```json\n[1, 1, 2]\n```", "cap": 0}
+{"suite": "dialects50", "id": "V01", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V02", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V03", "model": "vai", "reply": "[3,5,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V04", "model": "vai", "reply": "[2,4,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V05", "model": "vai", "reply": "[0, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V06", "model": "vai", "reply": "[0,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V07", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V08", "model": "vai", "reply": "[2, 3, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V09", "model": "vai", "reply": "[1, 2, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V10", "model": "vai", "reply": "[1,2,1]", "cap": 0}
+{"suite": "dialects50", "id": "V11", "model": "vai", "reply": "[15, 15, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V12", "model": "vai", "reply": "[15, 15, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V13", "model": "vai", "reply": "[2,7,8]", "cap": 0}
+{"suite": "dialects50", "id": "V14", "model": "vai", "reply": "[2,7,8]", "cap": 0}
+{"suite": "dialects50", "id": "V15", "model": "vai", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V16", "model": "vai", "reply": "[1, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V17", "model": "vai", "reply": "[14, 4, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V18", "model": "vai", "reply": "[14, 4, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V19", "model": "vai", "reply": "[3,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V20", "model": "vai", "reply": "[3,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V21", "model": "vai", "reply": "[200, 1800, 2300]", "cap": 0}
+{"suite": "dialects50", "id": "V22", "model": "vai", "reply": "[200, 1800, 2300]", "cap": 0}
+{"suite": "dialects50", "id": "V23", "model": "vai", "reply": "[1, 2, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V24", "model": "vai", "reply": "[1,2,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V25", "model": "vai", "reply": "[2, 3, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V26", "model": "vai", "reply": "[2, 3, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V27", "model": "vai", "reply": "[3,10,12]", "cap": 0}
+{"suite": "dialects50", "id": "V28", "model": "vai", "reply": "[3,10,12]", "cap": 0}
+{"suite": "dialects50", "id": "V29", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V30", "model": "vai", "reply": "[100, 10, 90]", "cap": 0}
+{"suite": "dialects50", "id": "V31", "model": "vai", "reply": "[1, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V32", "model": "vai", "reply": "[1, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V33", "model": "vai", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V34", "model": "vai", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V35", "model": "vai", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V36", "model": "vai", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V37", "model": "vai", "reply": "[22, 28, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V38", "model": "vai", "reply": "[22, 28, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V39", "model": "vai", "reply": "[8,3,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V40", "model": "vai", "reply": "[8,3,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V41", "model": "vai", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V42", "model": "vai", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V43", "model": "vai", "reply": "[0,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V44", "model": "vai", "reply": "[0,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V45", "model": "vai", "reply": "[293, 298, 591]", "cap": 0}
+{"suite": "dialects50", "id": "V46", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V47", "model": "vai", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V48", "model": "vai", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V49", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V50", "model": "vai", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V51", "model": "vai", "reply": "[2, 1, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V52", "model": "vai", "reply": "[2, 1, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V53", "model": "vai", "reply": "[3,4,1]", "cap": 0}
+{"suite": "dialects50", "id": "V54", "model": "vai", "reply": "[3,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V55", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V56", "model": "vai", "reply": "[0,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V57", "model": "vai", "reply": "[1,0,2]", "cap": 0}
+{"suite": "dialects50", "id": "V58", "model": "vai", "reply": "[1,0,2]", "cap": 0}
+{"suite": "dialects50", "id": "V59", "model": "vai", "reply": "[5, 3, 10]", "cap": 0}
+{"suite": "dialects50", "id": "V60", "model": "vai", "reply": "[5,3,10]", "cap": 0}
+{"suite": "dialects50", "id": "V61", "model": "vai", "reply": "[1, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V62", "model": "vai", "reply": "[1, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V63", "model": "vai", "reply": "[30, 15, 20]", "cap": 0}
+{"suite": "dialects50", "id": "V64", "model": "vai", "reply": "[30, 15, 20]", "cap": 0}
+{"suite": "dialects50", "id": "V65", "model": "vai", "reply": "[5,5,1]", "cap": 0}
+{"suite": "dialects50", "id": "V66", "model": "vai", "reply": "[5,5,1]", "cap": 0}
+{"suite": "dialects50", "id": "V67", "model": "vai", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V68", "model": "vai", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V69", "model": "vai", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V70", "model": "vai", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V71", "model": "vai", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V72", "model": "vai", "reply": "[2, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V73", "model": "vai", "reply": "[4,5,0]", "cap": 0}
+{"suite": "dialects50", "id": "V74", "model": "vai", "reply": "[4,5,0]", "cap": 0}
+{"suite": "dialects50", "id": "V75", "model": "vai", "reply": "[1, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V76", "model": "vai", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V77", "model": "vai", "reply": "[2, 6, 10]", "cap": 0}
+{"suite": "dialects50", "id": "V78", "model": "vai", "reply": "[2,6,10]", "cap": 0}
+{"suite": "dialects50", "id": "V79", "model": "vai", "reply": "[1000, 1000, 500]", "cap": 0}
+{"suite": "dialects50", "id": "V80", "model": "vai", "reply": "[1000, 1000, 500]", "cap": 0}
+{"suite": "dialects50", "id": "V81", "model": "vai", "reply": "[2, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V82", "model": "vai", "reply": "[2, 1, 1]", "cap": 0}
+{"suite": "dialects50", "id": "V83", "model": "vai", "reply": "[4, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V84", "model": "vai", "reply": "[4, 1, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V85", "model": "vai", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V86", "model": "vai", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V87", "model": "vai", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V88", "model": "vai", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V89", "model": "vai", "reply": "[500, 2000, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V90", "model": "vai", "reply": "[500, 2000, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V91", "model": "vai", "reply": "[3,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V92", "model": "vai", "reply": "[3,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V93", "model": "vai", "reply": "[7,8,0]", "cap": 0}
+{"suite": "dialects50", "id": "V94", "model": "vai", "reply": "[7, 8, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V95", "model": "vai", "reply": "[0,20,120]", "cap": 0}
+{"suite": "dialects50", "id": "V96", "model": "vai", "reply": "[0,20,120]", "cap": 0}
+{"suite": "dialects50", "id": "V97", "model": "vai", "reply": "[1,0,0]", "cap": 0}
+{"suite": "dialects50", "id": "V98", "model": "vai", "reply": "[1, 0, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V99", "model": "vai", "reply": "[1, 1, 2]", "cap": 0}
+{"suite": "dialects50", "id": "V100", "model": "vai", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V01", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V02", "model": "nemo", "reply": "[4,2,8]", "cap": 0}
+{"suite": "dialects50", "id": "V03", "model": "nemo", "reply": "[2,4,1]", "cap": 0}
+{"suite": "dialects50", "id": "V04", "model": "nemo", "reply": "[-1,4,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V05", "model": "nemo", "reply": "[1,0,0]", "cap": 0}
+{"suite": "dialects50", "id": "V06", "model": "nemo", "reply": "[0,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V07", "model": "nemo", "reply": "[2,3,1]", "cap": 0}
+{"suite": "dialects50", "id": "V08", "model": "nemo", "reply": "[2,3,1]", "cap": 0}
+{"suite": "dialects50", "id": "V09", "model": "nemo", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V10", "model": "nemo", "reply": "[1,2,1]", "cap": 0}
+{"suite": "dialects50", "id": "V11", "model": "nemo", "reply": "[15,15,1]", "cap": 0}
+{"suite": "dialects50", "id": "V12", "model": "nemo", "reply": "[15, 15, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V13", "model": "nemo", "reply": "[2,7,8]", "cap": 0}
+{"suite": "dialects50", "id": "V14", "model": "nemo", "reply": "[2,7,8]", "cap": 0}
+{"suite": "dialects50", "id": "V15", "model": "nemo", "reply": "[2,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V16", "model": "nemo", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V17", "model": "nemo", "reply": "[14,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V18", "model": "nemo", "reply": "[14,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V19", "model": "nemo", "reply": "[3,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V20", "model": "nemo", "reply": "[3, 2, 0]", "cap": 0}
+{"suite": "dialects50", "id": "V21", "model": "nemo", "reply": "[75,1125,1425]", "cap": 0}
+{"suite": "dialects50", "id": "V22", "model": "nemo", "reply": "[200,1800,2300]", "cap": 0}
+{"suite": "dialects50", "id": "V23", "model": "nemo", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V24", "model": "nemo", "reply": "[1,2,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V25", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V26", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V27", "model": "nemo", "reply": "[3,10,12]", "cap": 0}
+{"suite": "dialects50", "id": "V28", "model": "nemo", "reply": "[3,10,12]", "cap": 0}
+{"suite": "dialects50", "id": "V29", "model": "nemo", "reply": "[50, 10, 40]", "cap": 0}
+{"suite": "dialects50", "id": "V30", "model": "nemo", "reply": "[100,10,70]", "cap": 0}
+{"suite": "dialects50", "id": "V31", "model": "nemo", "reply": "[1,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V32", "model": "nemo", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V33", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V34", "model": "nemo", "reply": "[2,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V35", "model": "nemo", "reply": "[2,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V36", "model": "nemo", "reply": "[2, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V37", "model": "nemo", "reply": "[22,28,2]", "cap": 0}
+{"suite": "dialects50", "id": "V38", "model": "nemo", "reply": "[22,28,2]", "cap": 0}
+{"suite": "dialects50", "id": "V39", "model": "nemo", "reply": "[8,3,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V40", "model": "nemo", "reply": "[8,3,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V41", "model": "nemo", "reply": "[2,2,1]", "cap": 0}
+{"suite": "dialects50", "id": "V42", "model": "nemo", "reply": "[1,2,1]", "cap": 0}
+{"suite": "dialects50", "id": "V43", "model": "nemo", "reply": "[0,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V44", "model": "nemo", "reply": "[0,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V45", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V46", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V47", "model": "nemo", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V48", "model": "nemo", "reply": "[2,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V49", "model": "nemo", "reply": "[1, -1, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V50", "model": "nemo", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V51", "model": "nemo", "reply": "[2,1,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V52", "model": "nemo", "reply": "[2, 1, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V53", "model": "nemo", "reply": "[0,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V54", "model": "nemo", "reply": "[3,4,2]", "cap": 0}
+{"suite": "dialects50", "id": "V55", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V56", "model": "nemo", "reply": "[0,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V57", "model": "nemo", "reply": "[1,0,2]", "cap": 0}
+{"suite": "dialects50", "id": "V58", "model": "nemo", "reply": "[1,0,2]", "cap": 0}
+{"suite": "dialects50", "id": "V59", "model": "nemo", "reply": "[5,3,10]", "cap": 0}
+{"suite": "dialects50", "id": "V60", "model": "nemo", "reply": "[5,3,10]", "cap": 0}
+{"suite": "dialects50", "id": "V61", "model": "nemo", "reply": "[1,2,0]", "cap": 0}
+{"suite": "dialects50", "id": "V62", "model": "nemo", "reply": "[1,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V63", "model": "nemo", "reply": "[30,15,20]", "cap": 0}
+{"suite": "dialects50", "id": "V64", "model": "nemo", "reply": "[30,15,20]", "cap": 0}
+{"suite": "dialects50", "id": "V65", "model": "nemo", "reply": "[5,5,1]", "cap": 0}
+{"suite": "dialects50", "id": "V66", "model": "nemo", "reply": "[5,5,1]", "cap": 0}
+{"suite": "dialects50", "id": "V67", "model": "nemo", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V68", "model": "nemo", "reply": "[1,0,1]", "cap": 0}
+{"suite": "dialects50", "id": "V69", "model": "nemo", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V70", "model": "nemo", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V71", "model": "nemo", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V72", "model": "nemo", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V73", "model": "nemo", "reply": "[4,5,0]", "cap": 0}
+{"suite": "dialects50", "id": "V74", "model": "nemo", "reply": "[4,5,0]", "cap": 0}
+{"suite": "dialects50", "id": "V75", "model": "nemo", "reply": "[1,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V76", "model": "nemo", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V77", "model": "nemo", "reply": "[2,-1,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V78", "model": "nemo", "reply": "[2,6,10]", "cap": 0}
+{"suite": "dialects50", "id": "V79", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V80", "model": "nemo", "reply": "[1000,1000,500]", "cap": 0}
+{"suite": "dialects50", "id": "V81", "model": "nemo", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V82", "model": "nemo", "reply": "[2,1,1]", "cap": 0}
+{"suite": "dialects50", "id": "V83", "model": "nemo", "reply": "[4,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V84", "model": "nemo", "reply": "[4,1,0]", "cap": 0}
+{"suite": "dialects50", "id": "V85", "model": "nemo", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V86", "model": "nemo", "reply": "[2,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V87", "model": "nemo", "reply": "[1, 0, -1]", "cap": 0}
+{"suite": "dialects50", "id": "V88", "model": "nemo", "reply": "[1,0,-1]", "cap": 0}
+{"suite": "dialects50", "id": "V89", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V90", "model": "nemo", "reply": "[500,2000,0]", "cap": 0}
+{"suite": "dialects50", "id": "V91", "model": "nemo", "reply": "[3,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V92", "model": "nemo", "reply": "[3,2,2]", "cap": 0}
+{"suite": "dialects50", "id": "V93", "model": "nemo", "reply": "", "cap": 1}
+{"suite": "dialects50", "id": "V94", "model": "nemo", "reply": "[7,8,0]", "cap": 0}
+{"suite": "dialects50", "id": "V95", "model": "nemo", "reply": "[0,20,120]", "cap": 0}
+{"suite": "dialects50", "id": "V96", "model": "nemo", "reply": "[0,20,120]", "cap": 0}
+{"suite": "dialects50", "id": "V97", "model": "nemo", "reply": "[1,0,0]", "cap": 0}
+{"suite": "dialects50", "id": "V98", "model": "nemo", "reply": "[1,0,0]", "cap": 0}
+{"suite": "dialects50", "id": "V99", "model": "nemo", "reply": "[1,1,2]", "cap": 0}
+{"suite": "dialects50", "id": "V100", "model": "nemo", "reply": "[1,1,2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b9b16f0f", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3e89bba1", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "93a60f13", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "841af50c", "model": "bonsai", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "bonsai", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "65059ad3", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "9c801734", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a3511567", "model": "bonsai", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "bonsai", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "4074fee4", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "86d53a74", "model": "bonsai", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "034ef826", "model": "bonsai", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "e20e76ee", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "fddf8d62", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ffdd210f", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "7b8025ea", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aa98e3b1", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "160ec049", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a65b520", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ddb07dbe", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "62e43f05", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3f7afe0b", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "f14ad7bb", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a96fddec", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c36d1fdd", "model": "bonsai", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b45ab49e", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c485fd6a", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "91258fa8", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a932896", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "d7a95fdc", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aeb01c27", "model": "bonsai", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "bonsai", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b9b16f0f", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3e89bba1", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "93a60f13", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "841af50c", "model": "daisy", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "daisy", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "65059ad3", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "9c801734", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a3511567", "model": "daisy", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "daisy", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "4074fee4", "model": "daisy", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "daisy", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "daisy", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "034ef826", "model": "daisy", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "e20e76ee", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "fddf8d62", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ffdd210f", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "7b8025ea", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aa98e3b1", "model": "daisy", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard4", "id": "160ec049", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a65b520", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ddb07dbe", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "62e43f05", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3f7afe0b", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "f14ad7bb", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a96fddec", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "daisy", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard4", "id": "c36d1fdd", "model": "daisy", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b45ab49e", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c485fd6a", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "91258fa8", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a932896", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "d7a95fdc", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aeb01c27", "model": "daisy", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "daisy", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "haiku", "reply": "[8, 8, 3, -1]", "cap": 0}
+{"suite": "hard4", "id": "b9b16f0f", "model": "haiku", "reply": "[8,8,3,1]", "cap": 0}
+{"suite": "hard4", "id": "3e89bba1", "model": "haiku", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard4", "id": "93a60f13", "model": "haiku", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard4", "id": "841af50c", "model": "haiku", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "haiku", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "haiku", "reply": "[2,2,0,2]", "cap": 0}
+{"suite": "hard4", "id": "65059ad3", "model": "haiku", "reply": "[2, 2, 0, 2]", "cap": 0}
+{"suite": "hard4", "id": "9c801734", "model": "haiku", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "haiku", "reply": "[2,-1,1,-1]", "cap": 0}
+{"suite": "hard4", "id": "a3511567", "model": "haiku", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "haiku", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard4", "id": "4074fee4", "model": "haiku", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "haiku", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "haiku", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "034ef826", "model": "haiku", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "haiku", "reply": "[3,2,3,9]", "cap": 0}
+{"suite": "hard4", "id": "e20e76ee", "model": "haiku", "reply": "[3, 2, 3, 9]", "cap": 0}
+{"suite": "hard4", "id": "fddf8d62", "model": "haiku", "reply": "[3, 3, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "ffdd210f", "model": "haiku", "reply": "[3, 3, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "7b8025ea", "model": "haiku", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard4", "id": "aa98e3b1", "model": "haiku", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard4", "id": "160ec049", "model": "haiku", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard4", "id": "4a65b520", "model": "haiku", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard4", "id": "ddb07dbe", "model": "haiku", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard4", "id": "62e43f05", "model": "haiku", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard4", "id": "3f7afe0b", "model": "haiku", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "f14ad7bb", "model": "haiku", "reply": "[3,5,6,2]", "cap": 0}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "haiku", "reply": "[4, 3, 11, 0]", "cap": 0}
+{"suite": "hard4", "id": "a96fddec", "model": "haiku", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "haiku", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard4", "id": "c36d1fdd", "model": "haiku", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "haiku", "reply": "[5,5,3,6]", "cap": 0}
+{"suite": "hard4", "id": "b45ab49e", "model": "haiku", "reply": "[5, 4, -1, 6]", "cap": 0}
+{"suite": "hard4", "id": "c485fd6a", "model": "haiku", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard4", "id": "91258fa8", "model": "haiku", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard4", "id": "4a932896", "model": "haiku", "reply": "[6, 2, 2, 3]", "cap": 0}
+{"suite": "hard4", "id": "d7a95fdc", "model": "haiku", "reply": "[12, 8, 3, 4]", "cap": 0}
+{"suite": "hard4", "id": "aeb01c27", "model": "haiku", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "haiku", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b9b16f0f", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3e89bba1", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "93a60f13", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "841af50c", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "d427a3fe", "model": "ling", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "65059ad3", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "9c801734", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a3511567", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aa1af29b", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4074fee4", "model": "ling", "reply": "[2, 5, 5, 2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "ling", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "034ef826", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "37c91eb3", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "e20e76ee", "model": "ling", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard4", "id": "fddf8d62", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ffdd210f", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "7b8025ea", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aa98e3b1", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "160ec049", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a65b520", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ddb07dbe", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "62e43f05", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3f7afe0b", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "f14ad7bb", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a96fddec", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c36d1fdd", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "fd726174", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b45ab49e", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c485fd6a", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "91258fa8", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a932896", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "d7a95fdc", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aeb01c27", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "0c092a89", "model": "ling", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "luna", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard4", "id": "b9b16f0f", "model": "luna", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard4", "id": "3e89bba1", "model": "luna", "reply": "[12,13,11,5]", "cap": 0}
+{"suite": "hard4", "id": "93a60f13", "model": "luna", "reply": "[12,13,11,5]", "cap": 0}
+{"suite": "hard4", "id": "841af50c", "model": "luna", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "luna", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "luna", "reply": "[2,2,2,2]", "cap": 0}
+{"suite": "hard4", "id": "65059ad3", "model": "luna", "reply": "[2,2,2,2]", "cap": 0}
+{"suite": "hard4", "id": "9c801734", "model": "luna", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "luna", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard4", "id": "a3511567", "model": "luna", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "luna", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard4", "id": "4074fee4", "model": "luna", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "luna", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "luna", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard4", "id": "034ef826", "model": "luna", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "luna", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard4", "id": "e20e76ee", "model": "luna", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard4", "id": "fddf8d62", "model": "luna", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard4", "id": "ffdd210f", "model": "luna", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard4", "id": "7b8025ea", "model": "luna", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard4", "id": "aa98e3b1", "model": "luna", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard4", "id": "160ec049", "model": "luna", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard4", "id": "4a65b520", "model": "luna", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard4", "id": "ddb07dbe", "model": "luna", "reply": "[110,25,0,55]", "cap": 0}
+{"suite": "hard4", "id": "62e43f05", "model": "luna", "reply": "[110,25,0,55]", "cap": 0}
+{"suite": "hard4", "id": "3f7afe0b", "model": "luna", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "f14ad7bb", "model": "luna", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "luna", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard4", "id": "a96fddec", "model": "luna", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "luna", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard4", "id": "c36d1fdd", "model": "luna", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "luna", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard4", "id": "b45ab49e", "model": "luna", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard4", "id": "c485fd6a", "model": "luna", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard4", "id": "91258fa8", "model": "luna", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard4", "id": "4a932896", "model": "luna", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard4", "id": "d7a95fdc", "model": "luna", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard4", "id": "aeb01c27", "model": "luna", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "luna", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b9b16f0f", "model": "nano", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard4", "id": "3e89bba1", "model": "nano", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard4", "id": "93a60f13", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "841af50c", "model": "nano", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "nano", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "65059ad3", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "9c801734", "model": "nano", "reply": "[1, 1, 2, 3]", "cap": 0}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "nano", "reply": "[1, 1, 2, 3]", "cap": 0}
+{"suite": "hard4", "id": "a3511567", "model": "nano", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "nano", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "4074fee4", "model": "nano", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "nano", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "034ef826", "model": "nano", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "nano", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard4", "id": "e20e76ee", "model": "nano", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard4", "id": "fddf8d62", "model": "nano", "reply": "[3, 3, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "ffdd210f", "model": "nano", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard4", "id": "7b8025ea", "model": "nano", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard4", "id": "aa98e3b1", "model": "nano", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard4", "id": "160ec049", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a65b520", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ddb07dbe", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "62e43f05", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3f7afe0b", "model": "nano", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "f14ad7bb", "model": "nano", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "nano", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard4", "id": "a96fddec", "model": "nano", "reply": "[4, 3, 11, 0]", "cap": 0}
+{"suite": "hard4", "id": "59a3f048", "model": "nano", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard4", "id": "c36d1fdd", "model": "nano", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "nano", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard4", "id": "b45ab49e", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c485fd6a", "model": "nano", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard4", "id": "91258fa8", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a932896", "model": "nano", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard4", "id": "d7a95fdc", "model": "nano", "reply": "[12, 8, 3, 4]", "cap": 0}
+{"suite": "hard4", "id": "aeb01c27", "model": "nano", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "nano", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b9b16f0f", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3e89bba1", "model": "qwen", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard4", "id": "93a60f13", "model": "qwen", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard4", "id": "841af50c", "model": "qwen", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "qwen", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "65059ad3", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "9c801734", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "qwen", "reply": "```json\n[1, 1, 2, 3]\n```", "cap": 0}
+{"suite": "hard4", "id": "a3511567", "model": "qwen", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "qwen", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard4", "id": "4074fee4", "model": "qwen", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "qwen", "reply": "```json\n[2, 5, 2, 2]\n```", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "qwen", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "034ef826", "model": "qwen", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "e20e76ee", "model": "qwen", "reply": "[1, 2, 1, 9]", "cap": 0}
+{"suite": "hard4", "id": "fddf8d62", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ffdd210f", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "7b8025ea", "model": "qwen", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard4", "id": "aa98e3b1", "model": "qwen", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard4", "id": "160ec049", "model": "qwen", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard4", "id": "4a65b520", "model": "qwen", "reply": "[-1, -1, 0, 1]", "cap": 0}
+{"suite": "hard4", "id": "ddb07dbe", "model": "qwen", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard4", "id": "62e43f05", "model": "qwen", "reply": "[150, 25, 0, 55]", "cap": 0}
+{"suite": "hard4", "id": "3f7afe0b", "model": "qwen", "reply": "[3, 5, 7, 2]", "cap": 0}
+{"suite": "hard4", "id": "f14ad7bb", "model": "qwen", "reply": "[2, 4, 6, 2]", "cap": 0}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a96fddec", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "qwen", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard4", "id": "c36d1fdd", "model": "qwen", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "qwen", "reply": "```json\n[5, 3, 3, 6]\n```", "cap": 0}
+{"suite": "hard4", "id": "b45ab49e", "model": "qwen", "reply": "```json\n[5, 3, 3, 6]\n```", "cap": 0}
+{"suite": "hard4", "id": "c485fd6a", "model": "qwen", "reply": "[2, 3, 1, 1]", "cap": 0}
+{"suite": "hard4", "id": "91258fa8", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a932896", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "d7a95fdc", "model": "qwen", "reply": "```json\n[12, 8, 3, 4]\n```", "cap": 0}
+{"suite": "hard4", "id": "aeb01c27", "model": "qwen", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "qwen", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "c30fa05e", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b9b16f0f", "model": "vai", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard4", "id": "3e89bba1", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "93a60f13", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "841af50c", "model": "vai", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "d427a3fe", "model": "vai", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard4", "id": "24ed886f", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "65059ad3", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "9c801734", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "bf3e1c4b", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a3511567", "model": "vai", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard4", "id": "aa1af29b", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4074fee4", "model": "vai", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "86d53a74", "model": "vai", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard4", "id": "7ed797b9", "model": "vai", "reply": "[1, -1, 0, 1]", "cap": 0}
+{"suite": "hard4", "id": "034ef826", "model": "vai", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard4", "id": "37c91eb3", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "e20e76ee", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "fddf8d62", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ffdd210f", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "7b8025ea", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aa98e3b1", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "160ec049", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a65b520", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "ddb07dbe", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "62e43f05", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "3f7afe0b", "model": "vai", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "f14ad7bb", "model": "vai", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard4", "id": "8c6ccf0c", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "a96fddec", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "59a3f048", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c36d1fdd", "model": "vai", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard4", "id": "fd726174", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "b45ab49e", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "c485fd6a", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "91258fa8", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "4a932896", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "d7a95fdc", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard4", "id": "aeb01c27", "model": "vai", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard4", "id": "0c092a89", "model": "vai", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "bonsai", "reply": "[2, 2, 4, 0]", "cap": 0}
+{"suite": "hard16", "id": "b9b16f0f", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "d427a3fe", "model": "bonsai", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "65059ad3", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "9c801734", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aa1af29b", "model": "bonsai", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "bonsai", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "bonsai", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "e20e76ee", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "fddf8d62", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ffdd210f", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "7b8025ea", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "160ec049", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ddb07dbe", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "62e43f05", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "f14ad7bb", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "59a3f048", "model": "bonsai", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "bonsai", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "bonsai", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "4a932896", "model": "bonsai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aeb01c27", "model": "bonsai", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "b9b16f0f", "model": "daisy", "reply": "[8,8,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "3e89bba1", "model": "daisy", "reply": "[12,13,11,5]", "cap": 0}
+{"suite": "hard16", "id": "93a60f13", "model": "daisy", "reply": "[12,13,11,5]", "cap": 0}
+{"suite": "hard16", "id": "841af50c", "model": "daisy", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard16", "id": "d427a3fe", "model": "daisy", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "65059ad3", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "9c801734", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "daisy", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "a3511567", "model": "daisy", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "aa1af29b", "model": "daisy", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "daisy", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "daisy", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "daisy", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "daisy", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard16", "id": "37c91eb3", "model": "daisy", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard16", "id": "e20e76ee", "model": "daisy", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard16", "id": "fddf8d62", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ffdd210f", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "7b8025ea", "model": "daisy", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard16", "id": "aa98e3b1", "model": "daisy", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "160ec049", "model": "daisy", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "daisy", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard16", "id": "ddb07dbe", "model": "daisy", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard16", "id": "62e43f05", "model": "daisy", "reply": "[110,25,0,55]", "cap": 0}
+{"suite": "hard16", "id": "3f7afe0b", "model": "daisy", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "f14ad7bb", "model": "daisy", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "daisy", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard16", "id": "a96fddec", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "59a3f048", "model": "daisy", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "daisy", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "daisy", "reply": "[5, 3, 3, 6]", "cap": 0}
+{"suite": "hard16", "id": "b45ab49e", "model": "daisy", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "c485fd6a", "model": "daisy", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "91258fa8", "model": "daisy", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "4a932896", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "d7a95fdc", "model": "daisy", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aeb01c27", "model": "daisy", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard16", "id": "0c092a89", "model": "daisy", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "haiku", "reply": "[8,8,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "b9b16f0f", "model": "haiku", "reply": "[8,8,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "3e89bba1", "model": "haiku", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard16", "id": "93a60f13", "model": "haiku", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard16", "id": "841af50c", "model": "haiku", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "d427a3fe", "model": "haiku", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "haiku", "reply": "[2, 2, 0, 2]", "cap": 0}
+{"suite": "hard16", "id": "65059ad3", "model": "haiku", "reply": "[2, 2, 0, 2]", "cap": 0}
+{"suite": "hard16", "id": "9c801734", "model": "haiku", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "haiku", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "a3511567", "model": "haiku", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "aa1af29b", "model": "haiku", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "haiku", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "haiku", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "haiku", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "haiku", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "37c91eb3", "model": "haiku", "reply": "[3,2,3,9]", "cap": 0}
+{"suite": "hard16", "id": "e20e76ee", "model": "haiku", "reply": "[3,2,3,9]", "cap": 0}
+{"suite": "hard16", "id": "fddf8d62", "model": "haiku", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard16", "id": "ffdd210f", "model": "haiku", "reply": "[3, 3, 2, 2]", "cap": 0}
+{"suite": "hard16", "id": "7b8025ea", "model": "haiku", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard16", "id": "aa98e3b1", "model": "haiku", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard16", "id": "160ec049", "model": "haiku", "reply": "[-1, -1, 0, 1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "haiku", "reply": "[-1, -1, 0, 1]", "cap": 0}
+{"suite": "hard16", "id": "ddb07dbe", "model": "haiku", "reply": "[130, 60, 0, 35]", "cap": 0}
+{"suite": "hard16", "id": "62e43f05", "model": "haiku", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard16", "id": "3f7afe0b", "model": "haiku", "reply": "[3, 5, 7, 2]", "cap": 0}
+{"suite": "hard16", "id": "f14ad7bb", "model": "haiku", "reply": "[3, 5, 7, 2]", "cap": 0}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "haiku", "reply": "[4, 3, 11, 0]", "cap": 0}
+{"suite": "hard16", "id": "a96fddec", "model": "haiku", "reply": "[4, 3, 11, 0]", "cap": 0}
+{"suite": "hard16", "id": "59a3f048", "model": "haiku", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "haiku", "reply": "[14, 16, 50, 1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "haiku", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "b45ab49e", "model": "haiku", "reply": "[5,3,-1,6]", "cap": 0}
+{"suite": "hard16", "id": "c485fd6a", "model": "haiku", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "91258fa8", "model": "haiku", "reply": "[2,3,1,1]", "cap": 0}
+{"suite": "hard16", "id": "4a932896", "model": "haiku", "reply": "[6, 2, 2, 3]", "cap": 0}
+{"suite": "hard16", "id": "d7a95fdc", "model": "haiku", "reply": "[12, 8, 3, 4]", "cap": 0}
+{"suite": "hard16", "id": "aeb01c27", "model": "haiku", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard16", "id": "0c092a89", "model": "haiku", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "b9b16f0f", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "3e89bba1", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "93a60f13", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "841af50c", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "d427a3fe", "model": "ling", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "65059ad3", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "9c801734", "model": "ling", "reply": "[nonempty truncated fragment omitted]", "cap": 1, "redacted": true}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "ling", "reply": "[1, 2, 3, 1]", "cap": 0}
+{"suite": "hard16", "id": "a3511567", "model": "ling", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "aa1af29b", "model": "ling", "reply": "[nonempty truncated fragment omitted]", "cap": 1, "redacted": true}
+{"suite": "hard16", "id": "4074fee4", "model": "ling", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "ling", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "034ef826", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "37c91eb3", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "e20e76ee", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "fddf8d62", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ffdd210f", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "7b8025ea", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aa98e3b1", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "160ec049", "model": "ling", "reply": "[1, 1, 1, 1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ddb07dbe", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "62e43f05", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "3f7afe0b", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "f14ad7bb", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "a96fddec", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "59a3f048", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "c36d1fdd", "model": "ling", "reply": "[14, 16, 48, 6]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "b45ab49e", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "c485fd6a", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "91258fa8", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "4a932896", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "d7a95fdc", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aeb01c27", "model": "ling", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "0c092a89", "model": "ling", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "luna", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "b9b16f0f", "model": "luna", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "3e89bba1", "model": "luna", "reply": "[12,13,11,5]", "cap": 0}
+{"suite": "hard16", "id": "93a60f13", "model": "luna", "reply": "[12,13,11,5]", "cap": 0}
+{"suite": "hard16", "id": "841af50c", "model": "luna", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard16", "id": "d427a3fe", "model": "luna", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "luna", "reply": "[2,2,2,2]", "cap": 0}
+{"suite": "hard16", "id": "65059ad3", "model": "luna", "reply": "[2,2,2,2]", "cap": 0}
+{"suite": "hard16", "id": "9c801734", "model": "luna", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "luna", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "a3511567", "model": "luna", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard16", "id": "aa1af29b", "model": "luna", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "luna", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "luna", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "luna", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "luna", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "37c91eb3", "model": "luna", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard16", "id": "e20e76ee", "model": "luna", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard16", "id": "fddf8d62", "model": "luna", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard16", "id": "ffdd210f", "model": "luna", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7b8025ea", "model": "luna", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "aa98e3b1", "model": "luna", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "160ec049", "model": "luna", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "luna", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard16", "id": "ddb07dbe", "model": "luna", "reply": "[110,25,0,55]", "cap": 0}
+{"suite": "hard16", "id": "62e43f05", "model": "luna", "reply": "[110,25,0,55]", "cap": 0}
+{"suite": "hard16", "id": "3f7afe0b", "model": "luna", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "f14ad7bb", "model": "luna", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "luna", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard16", "id": "a96fddec", "model": "luna", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard16", "id": "59a3f048", "model": "luna", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "luna", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "luna", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "b45ab49e", "model": "luna", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "c485fd6a", "model": "luna", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "91258fa8", "model": "luna", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "4a932896", "model": "luna", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard16", "id": "d7a95fdc", "model": "luna", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard16", "id": "aeb01c27", "model": "luna", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "0c092a89", "model": "luna", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "nano", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "b9b16f0f", "model": "nano", "reply": "[8, 8, 3, -1]", "cap": 0}
+{"suite": "hard16", "id": "3e89bba1", "model": "nano", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard16", "id": "93a60f13", "model": "nano", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard16", "id": "841af50c", "model": "nano", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard16", "id": "d427a3fe", "model": "nano", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "65059ad3", "model": "nano", "reply": "[2,2,2,2]", "cap": 0}
+{"suite": "hard16", "id": "9c801734", "model": "nano", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "nano", "reply": "[1, 1, 2, 3]", "cap": 0}
+{"suite": "hard16", "id": "a3511567", "model": "nano", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "aa1af29b", "model": "nano", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "nano", "reply": "[2, 5, 2, 2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "nano", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "nano", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "nano", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "37c91eb3", "model": "nano", "reply": "[1,2,1,9]", "cap": 0}
+{"suite": "hard16", "id": "e20e76ee", "model": "nano", "reply": "[3, 2, 3, 9]", "cap": 0}
+{"suite": "hard16", "id": "fddf8d62", "model": "nano", "reply": "[3, 3, 2, 2]", "cap": 0}
+{"suite": "hard16", "id": "ffdd210f", "model": "nano", "reply": "[3,3,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7b8025ea", "model": "nano", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard16", "id": "aa98e3b1", "model": "nano", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "160ec049", "model": "nano", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "nano", "reply": "[-1,-1,0,1]", "cap": 0}
+{"suite": "hard16", "id": "ddb07dbe", "model": "nano", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard16", "id": "62e43f05", "model": "nano", "reply": "[110,25,0,55]", "cap": 0}
+{"suite": "hard16", "id": "3f7afe0b", "model": "nano", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "f14ad7bb", "model": "nano", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "nano", "reply": "[4, 3, 11, 0]", "cap": 0}
+{"suite": "hard16", "id": "a96fddec", "model": "nano", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard16", "id": "59a3f048", "model": "nano", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "nano", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "nano", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "b45ab49e", "model": "nano", "reply": "[5, 3, 3, 6]", "cap": 0}
+{"suite": "hard16", "id": "c485fd6a", "model": "nano", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "91258fa8", "model": "nano", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "4a932896", "model": "nano", "reply": "[12, 8, 3, 4]", "cap": 0}
+{"suite": "hard16", "id": "d7a95fdc", "model": "nano", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard16", "id": "aeb01c27", "model": "nano", "reply": "[1, 0, -1, 2]", "cap": 0}
+{"suite": "hard16", "id": "0c092a89", "model": "nano", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "qwen", "reply": "[8, 2, 3, 1]", "cap": 0}
+{"suite": "hard16", "id": "b9b16f0f", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "3e89bba1", "model": "qwen", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard16", "id": "93a60f13", "model": "qwen", "reply": "[12, 13, 11, 5]", "cap": 0}
+{"suite": "hard16", "id": "841af50c", "model": "qwen", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "d427a3fe", "model": "qwen", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "qwen", "reply": "```json\n[2, 2, 2, 2]\n```", "cap": 0}
+{"suite": "hard16", "id": "65059ad3", "model": "qwen", "reply": "[2, 2, 2, 2]", "cap": 0}
+{"suite": "hard16", "id": "9c801734", "model": "qwen", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "qwen", "reply": "[1,1,2,3]", "cap": 0}
+{"suite": "hard16", "id": "a3511567", "model": "qwen", "reply": "[20, 17, 13, 54]", "cap": 0}
+{"suite": "hard16", "id": "aa1af29b", "model": "qwen", "reply": "```json\n[20, 17, 13, 54]\n```", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "qwen", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "qwen", "reply": "```json\n[2, 5, 2, 0]\n```", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "qwen", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "qwen", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard16", "id": "37c91eb3", "model": "qwen", "reply": "[1, 2, 1, 9]", "cap": 0}
+{"suite": "hard16", "id": "e20e76ee", "model": "qwen", "reply": "```json\n[1, 2, 1, 9]\n```", "cap": 0}
+{"suite": "hard16", "id": "fddf8d62", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ffdd210f", "model": "qwen", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "7b8025ea", "model": "qwen", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "aa98e3b1", "model": "qwen", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "160ec049", "model": "qwen", "reply": "[-1, -1, 0, 1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "qwen", "reply": "[-1, -1, 0, 1]", "cap": 0}
+{"suite": "hard16", "id": "ddb07dbe", "model": "qwen", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard16", "id": "62e43f05", "model": "qwen", "reply": "[110, 25, 0, 55]", "cap": 0}
+{"suite": "hard16", "id": "3f7afe0b", "model": "qwen", "reply": "[3, 5, 7, 2]", "cap": 0}
+{"suite": "hard16", "id": "f14ad7bb", "model": "qwen", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "qwen", "reply": "[4, 3, 7, 0]", "cap": 0}
+{"suite": "hard16", "id": "a96fddec", "model": "qwen", "reply": "[4,3,7,0]", "cap": 0}
+{"suite": "hard16", "id": "59a3f048", "model": "qwen", "reply": "```json\n[14, 16, 50, 1]\n```", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "qwen", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "qwen", "reply": "[5, 3, 3, 6]", "cap": 0}
+{"suite": "hard16", "id": "b45ab49e", "model": "qwen", "reply": "[5, 3, 3, 6]", "cap": 0}
+{"suite": "hard16", "id": "c485fd6a", "model": "qwen", "reply": "```json\n[2, 3, 1, 2]\n```", "cap": 0}
+{"suite": "hard16", "id": "91258fa8", "model": "qwen", "reply": "[2, 3, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "4a932896", "model": "qwen", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard16", "id": "d7a95fdc", "model": "qwen", "reply": "[12,8,3,4]", "cap": 0}
+{"suite": "hard16", "id": "aeb01c27", "model": "qwen", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "0c092a89", "model": "qwen", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "c30fa05e", "model": "vai", "reply": "[8,2,3,1]", "cap": 0}
+{"suite": "hard16", "id": "b9b16f0f", "model": "vai", "reply": "[8,2,3,-1]", "cap": 0}
+{"suite": "hard16", "id": "3e89bba1", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "93a60f13", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "841af50c", "model": "vai", "reply": "[1, 0, 1, 2]", "cap": 0}
+{"suite": "hard16", "id": "d427a3fe", "model": "vai", "reply": "[1,0,1,2]", "cap": 0}
+{"suite": "hard16", "id": "24ed886f", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "65059ad3", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "9c801734", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "bf3e1c4b", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "a3511567", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aa1af29b", "model": "vai", "reply": "[20,17,13,54]", "cap": 0}
+{"suite": "hard16", "id": "4074fee4", "model": "vai", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "86d53a74", "model": "vai", "reply": "[2,5,2,2]", "cap": 0}
+{"suite": "hard16", "id": "7ed797b9", "model": "vai", "reply": "[1, -1, 0, -1]", "cap": 0}
+{"suite": "hard16", "id": "034ef826", "model": "vai", "reply": "[1,-1,0,-1]", "cap": 0}
+{"suite": "hard16", "id": "37c91eb3", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "e20e76ee", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "fddf8d62", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ffdd210f", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "7b8025ea", "model": "vai", "reply": "[600,24,480,520]", "cap": 0}
+{"suite": "hard16", "id": "aa98e3b1", "model": "vai", "reply": "[600, 24, 480, 520]", "cap": 0}
+{"suite": "hard16", "id": "160ec049", "model": "vai", "reply": "[-1, -1, 0, 1]", "cap": 0}
+{"suite": "hard16", "id": "4a65b520", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "ddb07dbe", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "62e43f05", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "3f7afe0b", "model": "vai", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "f14ad7bb", "model": "vai", "reply": "[3,5,7,2]", "cap": 0}
+{"suite": "hard16", "id": "8c6ccf0c", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "a96fddec", "model": "vai", "reply": "[4,3,11,0]", "cap": 0}
+{"suite": "hard16", "id": "59a3f048", "model": "vai", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "c36d1fdd", "model": "vai", "reply": "[14,16,50,1]", "cap": 0}
+{"suite": "hard16", "id": "fd726174", "model": "vai", "reply": "[5,3,3,6]", "cap": 0}
+{"suite": "hard16", "id": "b45ab49e", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "c485fd6a", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "91258fa8", "model": "vai", "reply": "[2,3,1,2]", "cap": 0}
+{"suite": "hard16", "id": "4a932896", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "d7a95fdc", "model": "vai", "reply": "", "cap": 1}
+{"suite": "hard16", "id": "aeb01c27", "model": "vai", "reply": "[1,0,-1,2]", "cap": 0}
+{"suite": "hard16", "id": "0c092a89", "model": "vai", "reply": "[1,0,-1,2]", "cap": 0}
